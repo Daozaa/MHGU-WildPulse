@@ -9,7 +9,7 @@ MHGU Recomp 用的动态体力/耐力双条插件。全部图形由插件实时�
 
 请到 [Releases](https://github.com/Daozaa/MHGU-WildPulse/releases) 下载：
 
-- `MHGU_荒野风流动双条_Recomp_0.20.5_v1.1.zip`
+- `MHGU_WildPulse_Recomp_0.20.5_v1.1.zip`
 
 压缩包只包含插件与说明，不包含游戏本体或存档。
 
