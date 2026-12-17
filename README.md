@@ -79,3 +79,7 @@ mods/WildPulse/romfs/nativeNX/wildpulse/options.bin
 这是外观/界面显示插件，不含卡普空游戏资源。使用前请确认你拥有合法的《怪物猎人 XX / GU》游戏副本。
 
 作者：Daozaa
+
+## 许可
+
+MIT，见 `LICENSE`。
